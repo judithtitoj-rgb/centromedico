@@ -1,0 +1,161 @@
+[    {
+      "id": 1,
+      "nombre": "Ecografia morfologica",
+      "categoria": "Ecografia",
+      "precio": "195.00",
+      "stock": 10,
+      "imagenUrl": "../assets/img/ECO morfologica.png"
+    },
+    {
+      "id": 2,
+      "nombre": "Ecografia abdominal completo",
+      "categoria": "Ecografia",
+      "precio": "194.00",
+      "stock": 14,
+      "imagenUrl": "../assets/img/ECO abdominal.png"
+    },
+    {
+      "id": 3,
+      "nombre": "Ecografia de cuello",
+      "categoria": "Ecografia",
+      "precio": "142.00",
+      "stock": 10,
+      "imagenUrl": "./assets/img/ECO cuello.png"
+    },
+    {
+      "id": 4,
+      "nombre": "Ecografia de hombro",
+      "categoria": "Ecografia",
+      "precio": "142.00",
+      "stock": 12,
+      "imagenUrl": "./assets/img/ECO hombro.png"
+    },
+    {
+      "id": 5,
+      "nombre": "Ecografia tiroidea",
+      "categoria": "Ecografia",
+      "precio": "72.00",
+      "stock": 15,
+      "imagenUrl": "./assets/img/ECO cuello.png"
+    },
+    {
+      "id": 6,
+      "nombre": "RX Arco cigomatico",
+      "categoria": "Rayos X",
+      "precio": "150.00",
+      "stock": 10,
+      "imagenUrl": "./assets/img/RX arco.png"
+    },
+    {
+      "id": 7,
+      "nombre": "RX Articulacion coxo femoral bilateral",
+      "categoria": "Rayos X",
+      "precio": "150.00",
+      "stock": 10,
+      "imagenUrl": "./assets/img/RX articulacion.png"
+    },
+    {
+      "id": 8,
+      "nombre": "RX Articulacion tempo mandibulares",
+      "categoria": "Rayos X",
+      "precio": "138.00",
+      "stock": 30,
+      "imagenUrl": "./assets/img/RX mandibular.png"
+    },
+    {
+      "id": 9,
+      "nombre": "RX Atlas",
+      "categoria": "Rayos X",
+      "precio": "49.00",
+      "stock": 15,
+      "imagenUrl": "./assets/img/RX brazo.png"
+    },
+    {
+      "id": 10,
+      "nombre": "RX brazo bilateral ",
+      "categoria": "Rayos X",
+      "precio": "150.00",
+      "stock": 15,
+      "imagenUrl": "./assets/img/RX brazo.png"
+    },
+    {
+      "id": 11,
+      "nombre": "RX coxis",
+      "categoria": "Rayos X",
+      "precio": "84.00",
+      "stock": "30",
+      "imagenUrl": "./assets/img/RX coxis.png"
+    },
+    {
+      "id": 12,
+      "nombre": "Lab. 17 Cetosteroides totales orina",
+      "categoria": "Laboratorio",
+      "precio": "102.00",
+      "stock": 25,
+      "imagenUrl": "./assets/img/LAB.png"
+    },
+    {
+      "id": 13,
+      "nombre": "Lab. 5 Hidorxininolacetico",
+      "categoria": "Laboratorio",
+      "precio": "128.00",
+      "stock": 10,
+      "imagenUrl": "./assets/img/LAB.png"
+    },
+    {
+      "id": 14,
+      "nombre": "Lab. Acaros",
+      "categoria": "Laboratorio",
+      "precio": "32.00",
+      "stock": 16,
+      "imagenUrl": "./assets/img/LAB.png"
+    },
+    {
+      "id": 15,
+      "nombre": "Lab. Acido urico",
+      "categoria": "Laboratorio",
+      "precio": "21.00",
+      "stock": 15,
+      "imagenUrl": "./assets/img/LAB.png"
+    },
+    {
+      "id": 16,
+      "nombre": "Lab. Adenosina deaminasa",
+      "categoria": "Laboratorio",
+      "precio": "86.00",
+      "stock": 8,
+      "imagenUrl": "./assets/img/LAB.png"
+    },
+    {
+      "id": 17,
+      "nombre": "Lab. Examen completo de orina",
+      "categoria": "Laboratorio",
+      "precio": "24.00",
+      "stock": 30,
+      "imagenUrl": "./assets/img/LAB.png"
+    },
+    {
+      "id": 18,
+      "nombre": "Tom. Conductos auditivos",
+      "categoria": "Tomografia",
+      "precio": "323.00",
+      "stock": 20,
+      "imagenUrl": "./assets/img/LAB.png"
+    },
+    {
+      "id": 19,
+      "nombre": "Tom. Pared toraxica ",
+      "categoria": "Tomografia",
+      "precio": "423.00",
+      "stock": 12,
+      "imagenUrl": "./assets/img/Tom conductos.png"
+    },
+    {
+      "id": 20,
+      "nombre": "Tom. Pancreas",
+      "categoria": "Tomografia",
+      "precio": "255.00",
+      "stock": 10,
+      "imagenUrl": "./assets/img/Tom pancreas.png"
+    }
+  ]

@@ -1,0 +1,42 @@
+/* lo colocamos al centro */
+main {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* separamos cada div */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 3em;
+
+    button {
+        padding: 10px 20px;
+        border-radius: 6px;
+        border: 0;
+        cursor: pointer;
+        background-color: #00c2f3;
+    }
+
+    button:hover {
+        color: bisque;
+        background: linear-gradient(45deg, purple, rgb(20, 123, 220));
+    }
+}
+
+/* separamos label del input */
+form div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    input {
+        width: 200px;
+        padding: 10px 20px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+    }
+}
+            

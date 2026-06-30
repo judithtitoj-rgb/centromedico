@@ -1,0 +1,38 @@
+body{
+
+justify-content: center;
+align-items: center;
+
+display: flex;
+}
+
+#detalle{
+    display: flex;
+
+}
+
+#cuerpo{
+  /*flex-wrap: wrap; */
+  display: grid;
+  /* Crea 3 columnas iguales y automáticas */
+  grid-template-columns: repeat(4, 1fr); 
+  /* Espacio de separación (gap) entre las imágenes */
+  gap: 15px; 
+  /* Ancho máximo del contenedor en pantalla */
+  max-width: 1000px; 
+  margin: 0 auto;
+
+}
+
+@media (width < 1080px) {
+    #cuerpo {
+        grid-template-columns: repeat(2, auto);
+    }
+}
+
+@media (width < 700px) {
+    #cuerpo {
+        grid-template-columns: repeat(1, auto);
+    }
+}
+
